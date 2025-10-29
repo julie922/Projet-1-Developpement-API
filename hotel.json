@@ -1,0 +1,38 @@
+{
+  "name": "Grand Hotel",
+  "location": {
+    "address": "123 Main Street",
+    "city": "Anytown",
+    "state": "CA",
+    "zip": "12345",
+    "country": "USA"
+  },
+  "contact": {
+    "phone": "+1-555-555-5555",
+    "email": "info@grandhotel.com"
+  },
+  "facilities": [
+    "Restaurant",
+    "Swimming pool",
+    "Gym",
+    "Spa"
+  ],
+  "rooms": [
+    {
+      "id": 1,
+      "number": 101,
+      "name": "Standard Room",
+      "description": "A comfortable room with one king size bed and a private bathroom.",
+      "capacity": 2,
+      "price": 100
+    },
+    {
+      "id": 2,
+      "number": 102,
+      "name": "Deluxe Room",
+      "description": "A luxurious room with one king size bed, a private bathroom, and a balcony with ocean view.",
+      "capacity": 2,
+      "price": 200
+    }
+  ]
+}
