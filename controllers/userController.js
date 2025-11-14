@@ -21,7 +21,7 @@ export default class UserController {
   }
 
   getRoomById(req, res) {
-    const room = this.userService.getRoomById(req.params.id);
+    const room = this.userService.getRoomById(parseInt(req.params.id));
     if (room) {
       res.json(room);
     } else {

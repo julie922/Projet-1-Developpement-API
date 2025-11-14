@@ -17,7 +17,7 @@ export default class AdminController {
   }
 
   getClientById(req, res) {
-    const client = this.adminService.getClientById(req.params.id);
+    const client = this.adminService.getClientById(parseInt(req.params.id));
     if (client) {
       res.json(client);
     } else {

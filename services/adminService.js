@@ -8,7 +8,7 @@ export default class AdminService {
 
   getClientById(id) {
     const data = getClientsData();
-    return data.clients.find(c => c.id == id);
+    return data.clients.find(c => c.id === id);
   }
 
   addClient() {

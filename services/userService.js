@@ -14,7 +14,7 @@ export default class UserService {
 
   getRoomById(id) {
     const data = getHotelData();
-    return data.rooms.find(r => r.id == id);
+    return data.rooms.find(r => r.id === id);
   }
 
   reserveRoom() {
